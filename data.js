@@ -636,5 +636,19 @@ const curryNights = [
     image: "images/ifraaz_witham.jpg",
     coords: [51.797633,0.637001],
     attendees: ["Taylor Hickson","John Garrett","Wodge","Andy Bott","Jeff"]
+  },
+  {
+    id: 56,
+    name: "Rose of India",
+    location: "Chelmsford",
+    date: "2026-10-16",
+    organiser: "Jeff",
+    pub: "Ship",
+    rating: 4,
+    comment: "The Warm-Up: Met up at The Golden Fleece first per Taylor’s suggestion, which turned out to be a solid choice for a pre-meal pint.\n​Finding the Place: Took a wrong turn or two, but eventually tracked down the restaurant.\n​Atmosphere: Packed out to the rafters—100+ middle-aged fellas tucking into curries. Proper bustling Friday night crowd.\n​The Food: Excellent quality across the board. With some good variety and some new curries had by all, The onion bhajis were exceptional, and the desserts rounded off the meal on a high note.\n​The \"Andy Special\": Andy dodged a bullet by passing on the Andy Special this time, though judging by the ingredient list, it was guaranteed to deliver some serious heat.\n​Absences: John missed out on this trip, missing a worthy return visit (our last recorded stop here was back in 2021).\n​The Verdict\n​A strong 4/5. Would have hit full marks, but docked a point after the waiter gave some unsolicited tech advice—claiming my folding phone was \"dodgy\" and wouldn't last!\n\nOoo, forgot to add, post curry, we we visited the Ship for a nightcap, OMG who knew full on 90's electro music would be playing at volume 11 ! Definitely attracted a certain type of individual, not sure will be going back!",
+    image: "images/RoseofIndia.jpg",
+    images: ["images/RoseofIndia.jpg"],
+    coords: [51.737489,0.464487],
+    attendees: ["Wodge","Andy Bott","Taylor Hickson","Jeff"]
   }
 ];
