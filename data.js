@@ -650,5 +650,19 @@ const curryNights = [
     images: ["images/RoseofIndia.jpg"],
     coords: [51.737489,0.464487],
     attendees: ["Wodge","Andy Bott","Taylor Hickson","Jeff"]
+  },
+  {
+    id: 57,
+    name: "Seven Elephants",
+    location: "Chelmsford",
+    date: "2026-11-20",
+    organiser: "Andy Bott",
+    pub: "Nags Head",
+    rating: 2.5,
+    comment: "Seven Elephants, Chelmsford - A Night of Sliding Chairs and Sliding Standards\n\nThe Curry Club reconvened this month at Seven Elephants in Chelmsford, with the usual five suspects joined by special guest Gary (Taylor's Dad). Sadly, attendance was one short of expectations after Brazier withdrew at the last minute, leaving six hungry diners ready to put the restaurant through its paces.\n\nThe evening got off to a familiar start with the traditional allocation of two poppadoms per person. Unfortunately, the accompanying dips appeared to be operating under strict rationing measures, with several refill requests required to keep supplies at acceptable Curry Club levels. Thankfully, the onion bhajis were plentiful, earning widespread approval from the table and helping to avoid any early unrest.\n\nLocation-wise, Seven Elephants scored highly. With convenient parking, a pleasant stroll to the Nags Head beforehand, and an even shorter walk to the restaurant afterwards, logistics couldn't really have been better. Unfortunately, food service didn't quite match the efficiency of the parking arrangements, with mains arriving roughly an hour after orders had been placed.\n\nWhen the food eventually arrived, the general consensus was positive. The dishes were well received across the table, with the author opting for a Chicken 65, which certainly justified the wait more than the empty glasses of dip had earlier in the evening.\n\nDessert, however, felt like an afterthought. The menu offered very few options, there were no pictures to tempt weary diners, and perhaps most disappointingly of all, there was no sign of Punky. For some members, this may have been the final nail in the coffin of any dessert ambitions.\n\nThe biggest downside of the evening wasn't the food or even the service delay. It was the decision to seat the Curry Club directly next to a particularly enthusiastic group of twenty-somethings whose volume control appeared to be permanently disabled. Despite the restaurant containing numerous other diners, they showed little interest in moderating proceedings. At one point they were so close that one individual seemed in danger of becoming an honorary Curry Club member after nearly occupying the same seat as Taylor. Unsurprisingly, Taylor was less than impressed.\n\nThere was, however, one undeniable highlight. The restaurant's unusually slippery chairs provided endless entertainment for Jeff, who spent much of the evening discovering just how far he could glide before basic physics intervened. It is fair to say the chairs delivered more movement than the service staff.\n\nWith the late arrival of the mains extending the evening considerably, plans for a post-curry return visit to the Nags Head were reluctantly abandoned, with members instead opting to head home.\n\nCurry Club Verdict\n\nGood food, excellent location, strong bhaji performance, and memorable chair technology. Unfortunately, slow service and an excessively noisy neighbouring table significantly affected the overall experience.\n\nRating: 2.5 - 3.0 chillies out of 5 🌶️\n\n\"The food was good, the chairs were entertaining, but if we'd wanted to spend the evening with a group of shouting twenty-year-olds, we'd have booked a table in the middle of Freshers' Week.\"",
+    image: "images/Seven-Elephants_chelmsford.jpg",
+    images: ["images/Seven-Elephants_chelmsford.jpg"],
+    coords: [51.730309,0.474914],
+    attendees: ["John Garrett","Wodge","Andy Bott","Taylor Hickson","Jeff"]
   }
 ];
